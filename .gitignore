@@ -1,0 +1,42 @@
+.DS_Store
+node_modules/
+dist/
+build/
+.env
+.env.*
+*.log
+
+# Internal working files, not needed for the public site.
+archive/
+content/
+tools/
+
+# Keep the public repo lighter: publish only the images currently used by index.html.
+assets/images/inbox/*
+!assets/images/inbox/1.jpg
+!assets/images/inbox/2.jpg
+!assets/images/inbox/4.jpg
+!assets/images/inbox/9.jpg
+!assets/images/inbox/a.jpg
+!assets/images/inbox/d3.jpg
+!assets/images/inbox/dyo by rodolfo.jpg
+!assets/images/inbox/f.jpg
+!assets/images/inbox/g.jpg
+!assets/images/inbox/h.jpg
+!assets/images/inbox/i.jpg
+!assets/images/inbox/jornal correio.jpg
+!assets/images/inbox/jornal fran.jpg
+!assets/images/inbox/jornal franca.jpg
+!assets/images/inbox/jornal o norte 2.jpg
+!assets/images/inbox/jornal o norte.jpg
+!assets/images/inbox/premiere vision indigo.jpg
+!assets/images/inbox/pv4.JPG
+!assets/images/inbox/pv7.jpg
+
+# Original/duplicate partner logo downloads kept locally only.
+assets/images/partners/Frame-9.png.webp
+assets/images/partners/download.jpeg
+assets/images/partners/facebook-fallback.png
+assets/images/partners/images*.jpeg
+assets/images/partners/images.png
+assets/images/partners/texbrasil.gif

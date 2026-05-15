@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 72" role="img" aria-labelledby="title">
+  <title id="title">2OU4</title>
+  <rect width="220" height="72" fill="none"/>
+  <path d="M18 52 44 25c5-5 4-11-4-11-6 0-10 4-14 10l-9-6C23 7 31 2 43 2c17 0 27 12 17 25L40 48h26v14H18V52Z" fill="#111"/>
+  <path d="M77 33c0-18 12-31 30-31s30 13 30 31-12 31-30 31-30-13-30-31Zm44 0c0-10-5-17-14-17s-14 7-14 17 5 17 14 17 14-7 14-17Z" fill="#111"/>
+  <path d="M148 37V4h16v32c0 10 4 14 12 14s12-4 12-14V4h16v33c0 17-10 27-28 27s-28-10-28-27Z" fill="#111"/>
+  <path d="M196 47h-29V35l27-31h18v30h8v13h-8v15h-16V47Zm0-13V18l-14 16h14Z" fill="#6c7a5f"/>
+</svg>
