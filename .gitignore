@@ -40,3 +40,6 @@ assets/images/partners/facebook-fallback.png
 assets/images/partners/images*.jpeg
 assets/images/partners/images.png
 assets/images/partners/texbrasil.gif
+
+# Large source folder with extra material from Dyógenes; keep local only.
+assets/images/source-dyo-portfolio/

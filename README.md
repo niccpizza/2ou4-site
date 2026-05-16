@@ -1,6 +1,6 @@
 # 2OU4 Site
 
-Landing page / portfolio institucional para 2OU4 - Dyogenes Chaves Atelier.
+Landing page / portfolio institucional para 2OU4 - Dyógenes Chaves Atelier.
 
 ## Estrutura publica
 
