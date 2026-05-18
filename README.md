@@ -1,12 +1,22 @@
 # 2OU4 Site
 
-Landing page / portfolio institucional para 2OU4 - Dyógenes Chaves Atelier.
+Site institucional e portfolio para **2OU4 - Dyógenes Chaves Atelier**, empresa paraibana dedicada a projetos de produção cultural, curadoria, museografia, moda, design têxtil, artes visuais e intercâmbios culturais.
 
-## Estrutura publica
+Versão publicada: <https://niccpizza.github.io/2ou4-site/>
 
-- `index.html`: pagina principal do site.
-- `src/styles.css`: estilos globais.
-- `assets/images/`: imagens e logos usados pela pagina.
+## Sobre o projeto
+
+O site apresenta o atelier, sua equipe colaboradora, áreas de atuação, projetos selecionados, trajetória, arquivo visual, parceiros e informações de contato.
+
+Este repositório guarda a versão estática do site, construída com HTML e CSS simples para facilitar manutenção, revisão de textos e publicação pelo GitHub Pages.
+
+## Estrutura
+
+- `index.html`: conteúdo principal da página.
+- `src/styles.css`: estilos, layout responsivo e ajustes visuais.
+- `assets/images/`: imagens finais usadas no site.
+- `assets/images/source-dyo-portfolio/`: pasta local ignorada pelo Git, usada como fonte de imagens brutas.
+- `content/`: documentos locais de revisão de texto, quando existirem.
 
 ## Preview local
 
@@ -22,6 +32,16 @@ Depois abra:
 http://localhost:5173/
 ```
 
-## Publicacao
+## Publicação
 
-Este site e estatico e pode ser publicado pelo GitHub Pages a partir da branch `main`.
+O site é publicado pelo GitHub Pages a partir da branch `main`.
+
+Fluxo básico:
+
+```bash
+git add .
+git commit -m "Descreva a alteração"
+git push origin main
+```
+
+Depois do push, o GitHub Pages pode levar alguns minutos para atualizar a URL pública.
