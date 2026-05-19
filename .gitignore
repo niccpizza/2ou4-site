@@ -2,6 +2,7 @@
 node_modules/
 dist/
 build/
+deploy/
 .env
 .env.*
 *.log
@@ -40,6 +41,9 @@ assets/images/partners/facebook-fallback.png
 assets/images/partners/images*.jpeg
 assets/images/partners/images.png
 assets/images/partners/texbrasil.gif
+
+# Original JPG used only to generate the transparent logo.
+assets/images/logo/2ou4-logo.jpg
 
 # Large source folder with extra material from Dyógenes; keep local only.
 assets/images/source-dyo-portfolio/
